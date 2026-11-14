@@ -6493,5 +6493,48 @@ const SONGS_DATA = [
     "srcColor": "#9e9e9e",
     "fav": false,
     "thumbnailHint": "youtube"
+  },
+  {
+    "id": "secuencia-del-espiritu-santo",
+    "title": "SECUENCIA DEL ESPIRITU SANTO",
+    "artist": "PARROQUIA ESPIRITU SANTO",
+    "composer": "",
+    "key": "G",
+    "spotify": "https://open.spotify.com/intl-es/track/2WeU96fyMxKYoyiwnhvs4Y?si=d2e59543994a4291",
+    "spId": "2WeU96fyMxKYoyiwnhvs4Y",
+    "youtube": "https://www.youtube.com/watch?v=gUvobOfb1nY",
+    "ytId": "gUvobOfb1nY",
+    "content": "@@G  \nVen Espíritu Santo \n@@Em\ny envía del Cielo \n@@         C                         \nun rayo de Tu luz\n@@               G\n(un rayo de Tu luz). \n\n@@G  \nVen Padre de los pobres, \n@@Em\nven a darnos Tus dones, \n@@          C                         \nven a darnos Tu luz\n@@              G \n(a darnos Tu luz). \n\n\n@@Em        A  A7           D   \nConsolador, lleno de bondad, \n@@         C  D7     Em           \ndulce huésped del alma, \n@@       Am    D       G     B7  \nsuave alivio para el hombre.\n\n@@   Em        A         \nTú eres descanso, \n@@    A7             D\ndescanso en el trabajo, \n@@         C     D     Em             \ntemplanza de las pasiones, \n@@     D               G   \nalegría en nuestro llanto. \n\n\n@@G   \nPenetra con Tu santa luz \n@@          Em                            \nen lo más íntimo \n@@                    C\ndel corazón de tus fieles \n@@                     G   \n(del corazón de tus fieles). \n\n@@G   \nSin Tu ayuda divina \n@@Em\nno hay nada en el hombre, \n@@          C    \nnada que sea inocente \n@@           G\n(nada inocente). \n\n\n@@Em       A                      \nVen lávanos, \n@@A7                D\nlimpia nuestras manchas, \n@@   C        D    Em                   \nriega nuestra aridez,  \n@@Am         D     G     B7\ncura nuestras heridas. \n\n@@Em          A     A7      D   \nVen a suavizar nuestra dureza, \n@@    C           D      Em  \nenciende nuestra frialdad, \n@@    D                G\ncorrige nuestros desvíos. \n\n\n@@G\nConcede a tus fieles \n@@Em\nque en Ti confían, \n@@             C\nTus siete dones sagrados \n@@                     G\n(Tus siete dones sagrados). \n\n@@G\nPremia nuestra virtud,\n@@Em\nsalva nuestras almas, \n@@              C\ndanos la eterna alegría\n@@               G \n(danos Tu alegría). \n\n\n@@Em  A  A7        D         \nAmén. Amén, Aleluya. \n@@ Am B7 C  D   G  B7\nAleluya. Aleluya.\n\n@@Em  A  A7        D         \nAmén. Amén, Aleluya. \n@@ Am   C   D   G\nAleluya. Aleluya.",
+    "tags": [
+      "ESPÍRITU SANTO",
+      "LITÚRGICA"
+    ],
+    "source": "",
+    "srcTag": "base",
+    "srcColor": "#9e9e9e",
+    "fav": false,
+    "thumbnailHint": "youtube"
+  },
+  {
+    "id": "los-coros-del-universo",
+    "title": "LOS COROS DEL UNIVERSO",
+    "artist": "HAKUNA GROUP MUSIC",
+    "composer": "",
+    "key": "Am",
+    "spotify": "https://open.spotify.com/intl-es/track/4Kd1BPlAVPxN1J5mIS696N?si=ab652f3923ca4935",
+    "spId": "4Kd1BPlAVPxN1J5mIS696N",
+    "youtube": "https://www.youtube.com/watch?v=UqyH3j-nhmU",
+    "ytId": "UqyH3j-nhmU",
+    "content": "@@Am                F\nLos coros del universo\n@@              C \nte aclaman a Ti\n@@          G \na Ti para siempre (x2)\n\n\n@@F                        Am\nCon la Palabra y con Tu aliento\n@@                        C\nCreaste el mundo para mí\n@@                        G\nEstableciste espacio y tiempo\n\n@@F                   Am\nSostienes cada momento\n@@            C              G\nHoy te encuentro, vengo a Ti\n\n@@ F                    Am \nReconocemos Tu grandeza\n@@                    C\nEn el silencio de Tu sí\n@@                      G\nNos estremece Tu belleza\n\n@@          F              Am\nAhora estando en Tu presencia\n@@                      C\nNos postrarnos ante Ti\n@@           G\nSolo ante Ti\n\n@@F                 G\nGrandes y maravillosas \n@@F            Gsus G\nson todas Tus obras\n\n@@Am                F\nLos coros del universo\n@@              C \nte aclaman a Ti\n@@          G \na Ti para siempre (x2)\n\n\n@@F                         Am\nCon la Palabra y con Tu aliento\n@@                        C\nHiciste al hombre para Ti\n@@                       G\nNos haces hijos en Tu Hijo\n\n@@F           Am\nTodo fue creado por Él\n@@   C   G\nY para Él\n\n@@F                 G\nGrandes y maravillosas \n@@F            Gsus G\nson todas Tus obras\n\n\n@@Am                F\nLos coros del universo\n@@              C \nte aclaman a Ti\n@@          G \na Ti para siempre (x4)\n\n\n@@ C             F\nGloria, gloria a Ti\n@@        Am\nGloria a Ti\n@@          G\nA Ti para siempre (x4)\n\n\n@@Am                F\nLos coros del universo\n@@              C \nte aclaman a Ti\n@@          G \na Ti para siempre (x2)\n",
+    "tags": [
+      "ACCIÓN DE GRACIAS",
+      "ADORACIÓN",
+      "ALABANZA"
+    ],
+    "source": "",
+    "srcTag": "base",
+    "srcColor": "#9e9e9e",
+    "fav": false,
+    "thumbnailHint": "youtube"
   }
 ];
