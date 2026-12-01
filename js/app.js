@@ -229,6 +229,12 @@ function openSpotify() {
 // TRANSPOSICIÓN
 // ═══════════════════════════════════════════════════════
 
+// La píldora de tono muestra solo la nota ("F"), sin el desplazamiento "(+3)".
+// El detalle del desplazamiento sigue visible en el encabezado de la canción.
+function _pillKey(key) {
+  return String(key || '—').replace(/\s*\([+\-−]?\d+\)\s*$/, '');
+}
+
 function doTp(delta) {
   const s = songs.find(x => x.id === curId);
   if (!s) return;
@@ -236,7 +242,7 @@ function doTp(delta) {
   if (sem > 6) sem -= 12;
   const key = Transposer.displayKey(s.key, sem);
   document.getElementById('td').textContent          = key;
-  document.getElementById('tp-key-disp').textContent = key;
+  document.getElementById('tp-key-disp').textContent = _pillKey(key);
   document.getElementById('tp-rst').style.display    = sem !== 0 ? 'flex' : 'none';
   renderBody();
 }
@@ -1165,7 +1171,7 @@ function _presentApplyKeyDisplay() {
   if (!s) return;
   const key = Transposer.displayKey(s.key, sem);
   document.getElementById('td').textContent          = key + (capo > 0 ? ` [Capo ${capo}]` : '');
-  document.getElementById('tp-key-disp').textContent = key;
+  document.getElementById('tp-key-disp').textContent = _pillKey(key);
   document.getElementById('tp-rst').style.display    = sem !== 0 ? 'flex' : 'none';
   const capoDisp = document.getElementById('capo-disp');
   if (capoDisp) {
