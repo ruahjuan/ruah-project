@@ -6579,5 +6579,26 @@ const SONGS_DATA = [
     "srcColor": "#9e9e9e",
     "fav": false,
     "thumbnailHint": "youtube"
+  },
+  {
+    "id": "perfume-a-tus-pies",
+    "title": "PERFUME A TUS PIES",
+    "artist": "PASCUA JOVEN SAN ISIDRO",
+    "composer": "",
+    "key": "E",
+    "spotify": "https://open.spotify.com/intl-es/track/4Xh6dv5emzVbQGbDWGp2tS?si=4856b25cbca54c24",
+    "spId": "4Xh6dv5emzVbQGbDWGp2tS",
+    "youtube": "https://www.youtube.com/watch?v=OSKXSvmW-pU",
+    "ytId": "OSKXSvmW-pU",
+    "content": "@@E                        B\nCuando pienso en Tu amor\n@@              A\n​Y en Tu fidelidad\n@@                   B        \n​No puedo hacer más\n@@                      E\nque postrarme y adorar.\n@@                             B\n​Cuando pienso en como he sido\n@@                         A\n​Y hasta donde me has traído\n@@                 B\n​Me asombro de Ti\n\n@@C#m         B           A\n​Y no me quiero conformar\n@@C#m    B               A\n​He probado y quiero más\n\n@@E                               B\nYo quiero enamorarme más de Ti\n@@                         C#m\n​Enséñame a amarte y a vivir\n@@                   B            A\n​Conforme a Tu justicia y Tu verdad\n@@               B        E\n​Con mi vida quiero adorar.\n\n@@                                 B\n​Con todo lo que tengo y lo que soy\n@@                          C#m\n​Todo lo que he sido te lo doy\n@@              B       A\n​Que mi vida sea para Ti\n@@              B           E\n​Como un perfume a tus pies.\n\n\n@@E                       B\nCuando pienso en Tu cruz\n@@                      A\n​Y en todo lo que has dado\n@@               B                   \n​Tu sangre por mi, \n@@                E\npor llevar mi pecado.\n@@                       B\n​Cuando pienso en Tu mano\n@@                          A\n​Que hasta aquí hemos llegado\n@@             B\n​Por Tu fidelidad\n\n@@C#m         B           A\n​Y no me quiero conformar\n@@C#m    B               A\n​He probado y quiero más\n\n@@E                               B\nYo quiero enamorarme más de Ti\n@@                         C#m\n​Enséñame a amarte y a vivir\n@@                   B            A\n​Conforme a Tu justicia y Tu verdad\n@@               B        E\n​Con mi vida quiero adorar.\n\n@@                                 B\n​Con todo lo que tengo y lo que soy\n@@                          C#m\n​Todo lo que he sido te lo doy\n@@              B       A\n​Que mi vida sea para Ti\n@@              B           E\n​Como un perfume a tus pies.\n",
+    "tags": [
+      "ADORACIÓN",
+      "PASCUA"
+    ],
+    "source": "",
+    "srcTag": "base",
+    "srcColor": "#9e9e9e",
+    "fav": false,
+    "thumbnailHint": "youtube"
   }
 ];
