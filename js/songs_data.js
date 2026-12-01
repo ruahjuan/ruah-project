@@ -6558,5 +6558,26 @@ const SONGS_DATA = [
     "srcColor": "#9e9e9e",
     "fav": false,
     "thumbnailHint": "youtube"
+  },
+  {
+    "id": "lluvia-de-gracia",
+    "title": "LLUVIA DE GRACIA",
+    "artist": "TU GRACIA",
+    "composer": "",
+    "key": "C",
+    "spotify": "",
+    "spId": "",
+    "youtube": "https://www.youtube.com/watch?v=1Tee5M0WBss",
+    "ytId": "1Tee5M0WBss",
+    "content": "@@            C               G\nLluvia de Gracia pedimos a Ti,\n@@          Am                 F\nlluvia de Gracia derrama Señor,\n@@          C                G      F\nlluvia de Gracia en este lugar, derrama.\n\n@@ C         G\nOh oh oh oh\n@@Am         F\nOh oh oh oh oh\n@@C          G\nOh oh oh oh\n@@    F \nDerrama\n\n\n@@C                  G\nHay una lluvia de Gracia aquí\n@@Am                    F\nque está cayendo sobre nosotros,\n@@C                       G\ny quien más se entregará, \n@@           F\nmás se mojará.\n\n@@      C                 G\nHay muchas semillas para germinar\n@@Am                   F\ny muchos frutos hacer producir,\n@@C                  G\nrinde aquí tu corazón\n@@              F\nderrama Tu gracia\n\n\n@@            C               G\nLluvia de Gracia pedimos a Ti,\n@@          Am                 F\nlluvia de Gracia derrama Señor,\n@@          C                G      F\nlluvia de Gracia en este lugar, derrama.",
+    "tags": [
+      "ANIMACIÓN",
+      "ALABANZA"
+    ],
+    "source": "",
+    "srcTag": "base",
+    "srcColor": "#9e9e9e",
+    "fav": false,
+    "thumbnailHint": "youtube"
   }
 ];
