@@ -827,6 +827,19 @@ if (document.readyState === 'loading') {
   initSLReorder();
 }
 
+// El botón de reset de tono es solo ícono: se le da nombre accesible
+function initTpResetLabel() {
+  const b = document.getElementById('tp-rst');
+  if (!b) return;
+  b.title = 'Volver al tono original';
+  b.setAttribute('aria-label', 'Volver al tono original');
+}
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initTpResetLabel);
+} else {
+  initTpResetLabel();
+}
+
 // Ajusta el semitono de UNA canción del setlist directo desde el panel
 // (sin necesidad de entrar al modo Presentación). Usa el mismo storage
 // que _presentGoTo, así "Presentar" y el panel de Setlist siempre están
