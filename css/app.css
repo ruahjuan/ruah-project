@@ -1051,6 +1051,10 @@ body[data-view="home"] #logo .logo-sub{
 .sl-num{font-family:var(--font-m);font-size:10px;color:var(--muted);min-width:14px}
 .sl-del{margin-left:auto;font-size:14px;color:var(--muted)}
 .sl-del:hover{color:var(--f4)}
+.sl-handle{touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;flex-shrink:0;padding:8px 8px 8px 0;margin:-8px 0 -8px -4px;font-size:16px;line-height:1;color:var(--muted)}
+.sl-handle:active{cursor:grabbing}
+.sl-row.sl-dragging{background:var(--f1);box-shadow:0 2px 10px rgba(0,0,0,.18);position:relative;z-index:1}
+.sl-scroll.sl-sorting{user-select:none;-webkit-user-select:none}
 
 /* ── Mis Setlists (vista de listas guardadas) ── */
 .msl-empty{
