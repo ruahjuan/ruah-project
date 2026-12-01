@@ -6504,7 +6504,7 @@ const SONGS_DATA = [
     "spId": "2WeU96fyMxKYoyiwnhvs4Y",
     "youtube": "https://www.youtube.com/watch?v=gUvobOfb1nY",
     "ytId": "gUvobOfb1nY",
-    "content": "@@G  \nVen Espíritu Santo \n@@Em\ny envía del Cielo \n@@         C                         \nun rayo de Tu luz\n@@               G\n(un rayo de Tu luz). \n\n@@G  \nVen Padre de los pobres, \n@@Em\nven a darnos Tus dones, \n@@          C                         \nven a darnos Tu luz\n@@              G \n(a darnos Tu luz). \n\n\n@@Em        A  A7           D   \nConsolador, lleno de bondad, \n@@         C  D7     Em           \ndulce huésped del alma, \n@@       Am    D       G     B7  \nsuave alivio para el hombre.\n\n@@   Em        A         \nTú eres descanso, \n@@    A7             D\ndescanso en el trabajo, \n@@         C     D     Em             \ntemplanza de las pasiones, \n@@     D               G   \nalegría en nuestro llanto. \n\n\n@@G   \nPenetra con Tu santa luz \n@@          Em                            \nen lo más íntimo \n@@                    C\ndel corazón de tus fieles \n@@                     G   \n(del corazón de tus fieles). \n\n@@G   \nSin Tu ayuda divina \n@@Em\nno hay nada en el hombre, \n@@          C    \nnada que sea inocente \n@@           G\n(nada inocente). \n\n\n@@Em       A                      \nVen lávanos, \n@@A7                D\nlimpia nuestras manchas, \n@@   C        D    Em                   \nriega nuestra aridez,  \n@@Am         D     G     B7\ncura nuestras heridas. \n\n@@Em          A     A7      D   \nVen a suavizar nuestra dureza, \n@@    C           D      Em  \nenciende nuestra frialdad, \n@@    D                G\ncorrige nuestros desvíos. \n\n\n@@G\nConcede a tus fieles \n@@Em\nque en Ti confían, \n@@             C\nTus siete dones sagrados \n@@                     G\n(Tus siete dones sagrados). \n\n@@G\nPremia nuestra virtud,\n@@Em\nsalva nuestras almas, \n@@              C\ndanos la eterna alegría\n@@               G \n(danos Tu alegría). \n\n\n@@Em  A  A7        D         \nAmén. Amén, Aleluya. \n@@ Am B7 C  D   G  B7\nAleluya. Aleluya.\n\n@@Em  A  A7        D         \nAmén. Amén, Aleluya. \n@@ Am   C   D   G\nAleluya. Aleluya.",
+    "content": "@@G  \nVen Espíritu Santo \n@@Em\ny envía del Cielo \n@@         C                         \nun rayo de Tu luz\n@@               G\n(un rayo de Tu luz).\n\n@@G  \nVen Padre de los pobres, \n@@Em\nven a darnos Tus dones, \n@@          C                         \nven a darnos Tu luz\n@@              G   B7\n(a darnos Tu luz).\n\n\n@@Em        A  A7           D   \nConsolador, lleno de bondad, \n@@         C  D7     C           \ndulce huésped del alma, \n@@       Am    D       G     B7  \nsuave alivio para el hombre.\n\n@@   Em        A         \nTú eres descanso, \n@@    A7             D\ndescanso en el trabajo, \n@@         C     D     C             \ntemplanza de las pasiones, \n@@     D             G   \nalegría en nuestro llanto. \n\n\n@@G   \nPenetra con Tu Santa Luz \n@@          Em                            \nen lo más íntimo \n@@                    C\ndel corazón de tus fieles \n@@                     G   \n(del corazón de tus fieles).\n\n@@G   \nSin Tu ayuda divina \n@@Em\nno hay nada en el hombre, \n@@           C    \nnada que sea inocente \n@@           G     B7\n(nada inocente).\n\n\n@@Em       A                      \nVen lávanos, \n@@A7                D\nlimpia nuestras manchas, \n@@        C   D     C                   \nriega nuestra aridez,  \n@@Am         D     G    B7\ncura nuestras heridas. \n\n@@Em          A     A7      D   \nVen a suavizar nuestra dureza, \n@@        C       D      C  \nenciende nuestra frialdad, \n@@    D                G\ncorrige nuestros desvíos. \n\n\n@@G\nConcede a tus fieles \n@@Em\nque en Ti confían, \n@@             C\nTus siete dones sagrados \n@@                     G\n(Tus siete dones sagrados).\n\n@@G\nPremia nuestra virtud,\n@@Em\nsalva nuestras almas, \n@@              C\ndanos la eterna alegría\n@@               G \n(danos Tu alegría).\n\n\n@@Em  A  A7        D         \nAmén. Amén, Aleluya. \n@@ Am B7 C  D   G  B7\nAleluya. Aleluya.\n\n@@Em  A  A7        D         \nAmén. Amén, Aleluya. \n@@ Am   C   D   G\nAleluya. Aleluya.",
     "tags": [
       "ESPÍRITU SANTO",
       "LITÚRGICA"
@@ -6530,6 +6530,27 @@ const SONGS_DATA = [
       "ACCIÓN DE GRACIAS",
       "ADORACIÓN",
       "ALABANZA"
+    ],
+    "source": "",
+    "srcTag": "base",
+    "srcColor": "#9e9e9e",
+    "fav": false,
+    "thumbnailHint": "youtube"
+  },
+  {
+    "id": "aleluya",
+    "title": "ALELUYA",
+    "artist": "CUV MINISTERIO DE MUSICA",
+    "composer": "",
+    "key": "D",
+    "spotify": "https://open.spotify.com/intl-es/track/4gxGlpFRj3e9sxu6eH4Sf7?si=b79428bf88d8430f",
+    "spId": "4gxGlpFRj3e9sxu6eH4Sf7",
+    "youtube": "https://www.youtube.com/watch?v=CaReat9yUPk",
+    "ytId": "CaReat9yUPk",
+    "content": "@@    D      A7         D \nAleluya, aleluya, aleluya. \n@@    D      A7         D \nAleluya, aleluya, aleluya. (x4)",
+    "tags": [
+      "MISA",
+      "LITÚRGICA"
     ],
     "source": "",
     "srcTag": "base",
