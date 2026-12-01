@@ -259,28 +259,6 @@ const SONGS_DATA = [
     "thumbnailHint": "spotify"
   },
   {
-    "id": "aleluya",
-    "title": "ALELUYA",
-    "artist": "GRUPO DE MÚSICA LITÚRGICA",
-    "composer": "",
-    "key": "D",
-    "spotify": "",
-    "spId": "",
-    "youtube": "https://www.youtube.com/watch?v=ewbQkBa0oxI&list=OLAK5uy_lnYaXZrBydea01n5HoCdB9KNkJuoJIIf4&index=6",
-    "ytId": "ewbQkBa0oxI",
-    "content": "@@ D   Em  A    D\nAleluya, aleluya\n@@    Em   A   D\naleluya, aleluya\n\n@@ D   Em  A    D\nAleluya, aleluya\n@@    Em   A   D\naleluya, aleluya",
-    "tags": [
-      "ALELUYA",
-      "LITÚRGICA",
-      "MISA"
-    ],
-    "source": "",
-    "srcTag": "base",
-    "srcColor": "#9e9e9e",
-    "fav": false,
-    "thumbnailHint": "youtube"
-  },
-  {
     "id": "aleluya-busca-primero",
     "title": "ALELUYA (BUSCA PRIMERO)",
     "artist": "RENÉ BAUTISTA",
@@ -6538,19 +6516,20 @@ const SONGS_DATA = [
     "thumbnailHint": "youtube"
   },
   {
-    "id": "aleluya",
-    "title": "ALELUYA",
-    "artist": "CUV MINISTERIO DE MUSICA",
+    "id": "aleluya-cuv",
+    "title": "ALELUYA (CUV)",
+    "artist": "CUV MINISTERIO DE MÚSICA",
     "composer": "",
     "key": "D",
-    "spotify": "https://open.spotify.com/intl-es/track/4gxGlpFRj3e9sxu6eH4Sf7?si=b79428bf88d8430f",
+    "spotify": "https://open.spotify.com/intl-es/track/4gxGlpFRj3e9sxu6eH4Sf7?si=f254761c84ce48b0",
     "spId": "4gxGlpFRj3e9sxu6eH4Sf7",
     "youtube": "https://www.youtube.com/watch?v=CaReat9yUPk",
     "ytId": "CaReat9yUPk",
-    "content": "@@    D      A7         D \nAleluya, aleluya, aleluya. \n@@    D      A7         D \nAleluya, aleluya, aleluya. (x4)",
+    "content": "@@   D        A7         D \nAleluya, aleluya, aleluya. \n@@   D        A7         D \nAleluya, aleluya, aleluya. (X4)",
     "tags": [
       "MISA",
-      "LITÚRGICA"
+      "LITÚRGICA",
+      "ALELUYA"
     ],
     "source": "",
     "srcTag": "base",
