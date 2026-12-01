@@ -452,18 +452,26 @@ body[data-view="home"] #logo .logo-sub{
   display:flex;align-items:center;gap:7px;
   padding:7px 16px;
   border-bottom:1px solid var(--bord);
+  overflow-x:auto;scrollbar-width:none; /* si no entra todo, se desliza de costado en vez de desbordar la página */
 }
-/* El tono ya se muestra en el encabezado (#td, junto al artista), así que
-   se oculta esta píldora: ocupaba lugar y comprimía los botones +/−.
-   Se oculta por CSS (no se borra del HTML) porque app.js le escribe texto. */
+#shdr-row2::-webkit-scrollbar{display:none}
+#shdr-row2 > *{flex-shrink:0}
 #tp-key-disp{
-  display:none;
   min-width:52px;text-align:center;
+  white-space:nowrap;flex-shrink:0; /* nunca partir "B (-1)" en 2 líneas ni comprimir los botones +/− */
   font-family:var(--font-m);font-size:12px;font-weight:600;
   padding:3px 8px;border-radius:20px;
   background:var(--f1);color:var(--f4);border:1px solid var(--f3);
 }
 .shdr-sep{flex:1}
+/* Reset de tono: botón chico, solo ícono de recargar (el texto "Reset" se oculta con font-size:0) */
+#tp-rst{
+  width:27px;height:27px;padding:0;gap:0;
+  border-radius:50%;
+  align-items:center;justify-content:center;
+  font-size:0;
+}
+#tp-rst svg{width:13px;height:13px;flex-shrink:0}
 .shdr-pill{
   display:flex;align-items:center;gap:5px;
   height:28px;padding:0 11px;
