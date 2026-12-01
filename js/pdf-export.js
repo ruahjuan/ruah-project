@@ -35,6 +35,28 @@ const PdfExport = (function () {
 
   function toEur(note) { return EUR[note] || note; }
 
+  // ── Limpieza de texto para jsPDF ───────────────────────────────────────
+  // Las fuentes estándar de jsPDF (helvetica/courier) solo soportan WinAnsi
+  // (Latin-1 + algunos signos de cp1252). Si una línea trae UN carácter fuera
+  // de ese set (espacio especial, ancho cero, etc.), jsPDF dibuja TODA la línea
+  // con las letras separadas ("V e n  c o n") y getTextWidth/splitTextToSize
+  // calculan mal los anchos → el texto se desborda y pisa la otra columna.
+  const _NO_WINANSI = new RegExp(
+    '[^\\n\\r\\t\\x20-\\x7E\\xA0-\\xFF' +
+    '\\u20AC\\u201A\\u0192\\u201E\\u2026\\u2020\\u2021\\u02C6\\u2030\\u0160\\u2039\\u0152\\u017D' +
+    '\\u2018\\u2019\\u201C\\u201D\\u2022\\u2013\\u2014\\u02DC\\u2122\\u0161\\u203A\\u0153\\u017E\\u0178]',
+    'g'
+  );
+  function cleanPdfText(t) {
+    return String(t == null ? '' : t)
+      .normalize('NFC')                                          // e + ´ → é
+      .replace(/[\u200B-\u200F\u2028\u2029\u202A-\u202E\u2060\uFEFF\u00AD]/g, '') // invisibles
+      .replace(/[\u2000-\u200A\u202F\u205F\u3000]/g, ' ')        // espacios raros → espacio
+      .replace(/[\u2010\u2011\u2012\u2212]/g, '-')               // guiones raros → "-"
+      .replace(/\u266F/g, '#').replace(/\u266D/g, 'b')           // ♯ ♭ → # b
+      .replace(_NO_WINANSI, '');                                 // lo que siga sin soporte, afuera
+  }
+
   function americanToEuropean(chord) {
     const m = chord.match(/^([A-G][b#]?)(.*)/);
     if (!m) return chord;
@@ -123,13 +145,13 @@ const PdfExport = (function () {
     doc.setFont('helvetica', 'bold');
     doc.setFontSize(17);
     doc.setTextColor(20, 20, 20);
-    doc.text(song.title || 'Sin título', MARGIN, 19);
+    doc.text(cleanPdfText(song.title) || 'Sin título', MARGIN, 19);
 
     if (song.artist) {
       doc.setFont('helvetica', 'normal');
       doc.setFontSize(10.5);
       doc.setTextColor(...MUTE);
-      doc.text(song.artist, MARGIN, 25);
+      doc.text(cleanPdfText(song.artist), MARGIN, 25);
     }
 
     if (song.key) {
@@ -366,7 +388,7 @@ const PdfExport = (function () {
     const raw = (typeof Migrator !== 'undefined' && Migrator.migrate)
       ? Migrator.migrate(song.content || '')
       : (song.content || '');
-    return Parser.parse(raw);
+    return Parser.parse(cleanPdfText(raw));
   }
 
   /**
@@ -397,7 +419,7 @@ const PdfExport = (function () {
     doc.setFont('helvetica', 'bold');
     doc.setFontSize(24);
     doc.setTextColor(20, 20, 20);
-    doc.text(name || 'Setlist', MARGIN, 40);
+    doc.text(cleanPdfText(name) || 'Setlist', MARGIN, 40);
 
     doc.setDrawColor(...GOLD);
     doc.setLineWidth(0.6);
@@ -409,7 +431,7 @@ const PdfExport = (function () {
 
     items.forEach((it, i) => {
       doc.setTextColor(...MUTE);
-      doc.text(`${i + 1}. ${it.song.title}`, MARGIN, ly);
+      doc.text(`${i + 1}. ${cleanPdfText(it.song.title)}`, MARGIN, ly);
 
       if (it.song.key) {
         const label = Transposer.displayKey(it.song.key, it.sem || 0) + (it.capo ? ` [Capo ${it.capo}]` : '');
