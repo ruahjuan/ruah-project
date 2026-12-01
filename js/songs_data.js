@@ -6536,5 +6536,27 @@ const SONGS_DATA = [
     "srcColor": "#9e9e9e",
     "fav": false,
     "thumbnailHint": "youtube"
+  },
+  {
+    "id": "santo-cuv",
+    "title": "SANTO (CUV)",
+    "artist": "CUV MINISTERIO DE MÚSICA",
+    "composer": "",
+    "key": "A",
+    "spotify": "https://open.spotify.com/intl-es/track/4HURToccMvKcRDCGXSYIp9?si=70c08c7bc50b4927",
+    "spId": "4HURToccMvKcRDCGXSYIp9",
+    "youtube": "https://www.youtube.com/watch?v=aPge-Y8YckA",
+    "ytId": "aPge-Y8YckA",
+    "content": "@@A      C#m\nSanto, Santo \n@@D              A \nSanto es el Señor, \n@@Bm           E  \nDios del universo. \n\n@@A      C#m\nLlenos, llenos, \n@@D               A \nllenos están el cielo y la tierra \n@@Bm     E    C#7\nde tu gloria. \n\n\n@@  F#m          C#m\nHosanna en el cielo, \n@@   D           C#7\nhosanna en el cielo, \n@@    F#m         C#m\nbendito el que viene \n@@    D              E     \nen nombre del Señor. \n\n@@   F#m C#m   D   A \nHosanna, Hosanna \n@@  Bm           E7 D  A \nHosanna en el cielo.",
+    "tags": [
+      "MISA",
+      "LITÚRGICA",
+      "SANTO"
+    ],
+    "source": "",
+    "srcTag": "base",
+    "srcColor": "#9e9e9e",
+    "fav": false,
+    "thumbnailHint": "youtube"
   }
 ];
