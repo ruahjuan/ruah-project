@@ -712,7 +712,8 @@ function renderSL() {
         const t = tones[id] || { sem: 0, capo: 0 };
         const displayKey = Transposer.displayKey(s.key, t.sem || 0);
         const isCustom = !!(t.sem || t.capo);
-        return `<div class="sl-row">` +
+        return `<div class="sl-row" data-id="${esc(id)}">` +
+               `<span class="sl-handle" aria-label="Arrastrar para reordenar" title="Arrastrar para reordenar">≡</span>` +
                `<span class="sl-num">${i + 1}</span>` +
                `<span class="sl-title" onclick="openSong('${id}')">${esc(s.title)}</span>` +
                `<div class="sl-tone${isCustom ? ' sl-tone-custom' : ''}">` +
@@ -735,6 +736,95 @@ function renderSL() {
   const count = document.getElementById('pill-sl-count');
   if (btn) btn.style.display = setlist.length ? '' : 'none';
   if (count) count.textContent = setlist.length ? `(${setlist.length})` : '';
+}
+
+// ── Reordenar el setlist arrastrando ────────────────────────
+// Se arrastra desde el asa "≡" de cada fila (el resto de la fila sigue
+// permitiendo hacer scroll). Usa Pointer Events, así funciona igual con
+// el dedo y con el mouse. Los tonos NO se pierden al reordenar: se guardan
+// por canción y su clave (_setlistKey) no depende del orden.
+function initSLReorder() {
+  ['sl-scroll', 'mobile-sl-scroll'].forEach(boxId => {
+    const box = document.getElementById(boxId);
+    if (!box) return;
+
+    let row = null, pid = null, raf = 0, lastY = 0;
+
+    // Coloca la fila arrastrada según la posición del dedo
+    const moveRow = () => {
+      if (!row) return;
+      const others = [...box.querySelectorAll('.sl-row:not(.sl-dragging)')];
+      const next = others.find(o => {
+        const b = o.getBoundingClientRect();
+        return lastY < b.top + b.height / 2;
+      });
+      if (next) {
+        if (row.nextElementSibling !== next) box.insertBefore(row, next);
+      } else if (box.lastElementChild !== row) {
+        box.appendChild(row);
+      }
+    };
+
+    // Autoscroll si se arrastra cerca del borde superior/inferior
+    const autoscroll = () => {
+      if (!row) return;
+      const r = box.getBoundingClientRect();
+      const edge = 36;
+      if (lastY < r.top + edge) box.scrollTop -= 8;
+      else if (lastY > r.bottom - edge) box.scrollTop += 8;
+      moveRow();
+      raf = requestAnimationFrame(autoscroll);
+    };
+
+    box.addEventListener('pointerdown', e => {
+      const handle = e.target.closest('.sl-handle');
+      if (!handle || row) return;
+      row = handle.closest('.sl-row');
+      if (!row) return;
+      pid = e.pointerId;
+      lastY = e.clientY;
+      row.classList.add('sl-dragging');
+      box.classList.add('sl-sorting');
+      // La captura va en el contenedor (que no se mueve del DOM),
+      // así no se pierde cuando la fila cambia de lugar.
+      box.setPointerCapture(pid);
+      e.preventDefault();
+      raf = requestAnimationFrame(autoscroll);
+    });
+
+    box.addEventListener('pointermove', e => {
+      if (!row || e.pointerId !== pid) return;
+      lastY = e.clientY;
+      moveRow();
+    });
+
+    const finish = e => {
+      if (!row || e.pointerId !== pid) return;
+      cancelAnimationFrame(raf);
+      row.classList.remove('sl-dragging');
+      box.classList.remove('sl-sorting');
+      try { box.releasePointerCapture(pid); } catch (_) { /* noop */ }
+      row = null; pid = null;
+      commitSLOrder(box);
+    };
+    box.addEventListener('pointerup', finish);
+    box.addEventListener('pointercancel', finish);
+  });
+}
+
+// Lee el orden resultante del DOM y lo aplica al array del setlist
+function commitSLOrder(box) {
+  const order = [...box.querySelectorAll('.sl-row')].map(r => r.dataset.id);
+  const rest  = setlist.filter(id => !order.includes(id)); // ids sin fila (canción borrada del catálogo)
+  const next  = [...order, ...rest];
+  if (next.some((id, i) => id !== setlist[i])) setlist = next;
+  renderSL(); // renumera ambos paneles (desktop y mobile)
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initSLReorder);
+} else {
+  initSLReorder();
 }
 
 // Ajusta el semitono de UNA canción del setlist directo desde el panel
